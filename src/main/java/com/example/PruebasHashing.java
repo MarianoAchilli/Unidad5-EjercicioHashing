@@ -26,9 +26,8 @@ public class PruebasHashing {
         probarSaltPepperManual(PASSWORD);
     }
 
-    // ==================================================
+    
     // TAREA A.1 - MD5
-    // ==================================================
     private static void probarMD5(String password) {
         System.out.println("----- MD5 -----");
 
@@ -52,9 +51,7 @@ public class PruebasHashing {
         }
     }
 
-    // ==================================================
     // TAREA A.2 - BCrypt
-    // ==================================================
     private static void probarBCrypt(String password) {
         System.out.println("----- BCrypt -----");
 
@@ -91,9 +88,8 @@ public class PruebasHashing {
         System.out.println();
     }
 
-    // ==================================================
+    
     // TAREA A.3 - Argon2
-    // ==================================================
     private static void probarArgon2(String password) {
         System.out.println("----- Argon2 -----");
 
@@ -120,9 +116,7 @@ public class PruebasHashing {
         System.out.println();
     }
 
-    // ==================================================
     // TAREA B - Salt y Pepper manual
-    // ==================================================
     private static void probarSaltPepperManual(String password) {
         System.out.println("----- Salt + Pepper Manual -----");
 
